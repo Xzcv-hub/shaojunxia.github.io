@@ -1,6 +1,6 @@
 ---
 title:          "Hidden-Shot: Towards One-Shot Task Generalization for Low-Level Vision Generalist Models"
-# Original arXiv submission date; Paper opens the latest version.
+# Original arXiv submission date; Paper links to the Pattern Recognition publication.
 date:           2026-07-01 23:26:26 +0000
 selected:       true
 pub:            "Pattern Recognition"
@@ -14,5 +14,5 @@ authors:
   - Xianzheng Ma
   - Zichong Meng
 links:
-  Paper: https://arxiv.org/abs/2607.01535
+  Paper: https://www.sciencedirect.com/science/article/pii/S0031320326022624
 ---

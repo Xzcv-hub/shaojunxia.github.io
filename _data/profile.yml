@@ -79,9 +79,6 @@ awards:
         date: 2022
 
 
-
-
-
 # academic_service:
 # - Publication Record: To date, I have published more than 15 peer-reviewed journal or conference papers, most of which were in SCI Q1 journals. I also have several ongoing projects and preprints available on arXiv.
 
@@ -103,3 +100,9 @@ academic_service:
     Journal of Neural Engineering, Brain Imaging and Behavior, Cancer Imaging.
 #     Cancer Imaging, BMC Medical Imaging,
 #     Physics and Imaging in Radiation Oncology, Biomedical Signal Processing and Control, Abdominal Radiology, Physiological Measurement.
+
+memberships:
+  - name: IEEE Graduate Member
+  - prefix: "Member of "
+    name: Shenghan High IQ Society
+    url: https://www.iqsociety.org/societies/ittp/

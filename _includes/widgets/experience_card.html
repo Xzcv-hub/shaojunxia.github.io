@@ -88,6 +88,23 @@
                     </div>
                     {% endif %}
 
+
+                    {% if site.data.profile.memberships %}
+                    <div class="col-lg-6 mt-3">
+                        <div class="mx-2 my-1">
+                            <h6>Memberships</h6>
+
+                            <ul class="list small pl-3 mb-1">
+                                {% for item in site.data.profile.memberships %}
+                                <li class="mb-1">
+                                    {{ item.prefix }}{% if item.url %}<a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}
+                                </li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                    </div>
+                    {% endif %}
+
                 </div>  <!-- 关闭内部 masonry row -->
 
             </div>      <!-- 关闭 card-body -->
